@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/backend",
+  "stack": [
+    ".json(6)",
+    ".html(6)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/backend` \u2022 License: `Apache-2.0",
+  "file_count": 32,
+  "gh_pages_url": "https://faceprintpay.github.io/backend/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/backend/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/CATALOG.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/CHANGELOG.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/CONTRIBUTING.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/FEATURES.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/INDEX_DISCOVERY.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/QUICKSTART.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/c25_ipc/pending/meta_ip_notice_20260810.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/ai-web-extensions/LICENSE.md"
+  ],
+  "synced_at": "2026-12-21T21:16:32.667549"
+}
